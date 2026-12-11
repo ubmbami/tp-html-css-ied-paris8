@@ -1,0 +1,122 @@
+/* 
+==== METADONNEES DU FICHIER====
+Auteur: Ulysse Brice Mbami
+Date: 08.12.2026
+Cours: HTML-CSS de M. Kislin Duval
+Exercice 3.1
+Description: Mon profil professionnel en page HTML avec CSS: Une première dans ma carrière et ma vie: De meilleures pages naîtront avec l'expérience.
+Version: 0.2
+Fichier : css/style.css
+Utilisée par : index.html
+===============================
+*/
+
+/* ===== Aspects généraux du contenu de la page =====*/
+body {
+    background-color: lightblue;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    line-height: 1.5;
+    color:navy;
+}
+
+/* ===== Gestion des titres =====*/
+h1, h2, h3 {
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+h1 {font-size: 2rem;}
+h2 {font-size: 1.5rem;}
+h3 {font-size: 1.15rem;}
+
+/* ===== Menu des versions =====*/
+.versions ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.versions li {
+    float: left;
+}
+
+/* Nous avons choisi d'ajouter "display: block" afin que les liens soient cliquables en tant que blocs et non juste le texte du lien*/
+.versions a {
+    display: block;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: white;
+    background-color: navy;
+}
+
+.versions a:hover {
+    color: blueviolet;
+    background-color:aquamarine;
+}
+
+/* ===== Titre de la page =====*/
+/* En ajoutant "clear: both" au header, nous nous assurons qu'il ne se superpose pas avec le menu des versions. */
+header {
+    background-color:aliceblue;
+    padding: 1rem;
+    text-align: center;
+    clear: both;
+}
+
+/* ===== Séparation des colonnes =====*/
+#colonne {
+    float: left;
+    width: 25%;
+}
+
+#colonne img {
+    width: 100%;
+}
+
+#colonne nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+#colonne nav a {
+    display: block;
+    padding: 0.4rem 0.6rem;
+    text-decoration: none;
+}
+
+#colonne nav a:hover {
+    color:white;
+    background-color:blue;
+}
+
+/* ===== Le corps de la page =====*/
+/* Nous avons choisi d'ajouter une marge pour faire la place à la colonne de gauche. Nous avons choisi de ne pas la faire flotter afin de garder main dans le flux normal. Avec 28% de marge, l'espace pour la colonne flottante nous a semblé suffisant (25% colonne + 3% espace). */
+main {
+    margin-left: 28%;
+}
+
+/* ===== Présentation des années des expériences professionnelles =====*/
+.periode {
+    font-weight:bold;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: lightcyan;
+    padding: 0.4em;
+}
+
+/* ===== Bloc des langues parlées et écrites =====*/
+#langues img {
+    float: right;
+    width: 30%;
+    margin-left: 1em;
+}
+
+/* ===== Mes infos de contacts =====*/
+/* Le "clear: both" sous contacts nous a semblé judicieux, afin que ce bloc soit sous la photo du bloc "Langues". */
+#contact {
+    clear: both;
+}
+
+/* ===== Bas de page =====*/
+/* En ajoutant clear: both au footer, nous voulons nous assurer qu'il ne se superpose pas avec les éléments flottants (la colonne à gauche et la photo du bloc "Langues"). */
+
+footer {clear: both;}
+
