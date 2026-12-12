@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<!--Auteur: Ulysse Brice Mbami-->
+<!--date: 12.12.2026-->
+<!--Version: V0.3-->
+<!--Description: Mon profil professionnel en page HTML avec CSS et Tailwind: On avance-->
+<!--Exercice 3.1 partie 2 du cours HTML-CSS de M. Kislin Duval-->
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--rend le site responsive (adapté aux mobiles et tablettes)-->
+        <title>CV responsive (Tailwind) - Ulysse Brice Mbami - Responsable Qualité</title>
+        <link rel="stylesheet" href="css/tailwind.css">
+        <meta name="description" content="Expert en Gestion de la Qualité Logicielle, je suis très intéressé par les missions avec tâches d'optimisation de processus de tests.">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="https://tp.mbami.ch/ex3-1-responsive/">
+        <meta name="keywords" content="qa, qualité logicielle, tests, scrum, istqb"> <!--n'est plus utilisée par Google, mais pour besoin d'exercice, je la garde-->
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://tp.mbami.ch/ex3-1-responsive/">
+        <meta property="og:title" content="Expert Assurance Qualité de logiciels, produit et processus à votre service!">
+        <meta property="og:description" content="Moins de bugs visibles et invisibles, satisfaction clients garantie et augmentation des chiffres de vente avec des logiciels de qualité">
+        <meta property="og:image" content="https://tp.mbami.ch/ex3-1-responsive/images/ulysse-brice-mbami.jpg">
+        <meta property="og:site_name" content="www.mbami.ch">
+        <meta property="og:locale" content="fr_FR">
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Person",
+                "name": "Ulysse Brice Mbami",
+                "jobTitle": "Chef de projet / responsable de livraison / Responsable Qualité",
+                "email": "professionals@mbami.ch",
+                "address": {"@type": "PostalAddress", "addressLocality": "Bern", "addressCountry": "CH"},
+                "url": "https://tp.mbami.ch/ex3-1-responsive/",
+                "sameAs": ["https://www.linkedin.com/in/ulysse-brice-mbami-8ba91917a/", "https://www.mbami.ch"],
+                "alumniOf": ["IED Paris 8", "THM Giessen"],
+                "knowsLanguage": ["french", "english", "german", "spanish"]
+            }
+        </script>
+    </head>
+
+    <body class="bg-sky-100 text-slate-800 leading-relaxed">
+        <nav class="bg-blue-900">
+            <ul class="flex">
+                <li><a href="../ex2-1/"  class="block px-4 py-2 text-white hover:bg-sky-300 hover:text-blue-900">CV HTML</a></li>
+                <li><a href="../ex3-1/"  class="block px-4 py-2 text-white hover:bg-sky-300 hover:text-blue-900">CV stylé</a></li>
+                <li><a href="../ex3-1-responsive/"  class="block px-4 py-2 text-white hover:bg-sky-300 hover:text-blue-900">CV responsive</a></li>
+            </ul>
+        </nav>
+        <header class="bg-white p-4 text-center">
+            <h1 class="text-2xl md:text-4xl font-bold text-blue-900">Ulysse Brice Mbami</h1>
+            <p>Chef de projet / Responsable de livraison / Responsable Qualité</p>
+        </header>
+        <div id="conteneur" class="md:flex md:gap-6 p-4">
+            <div id="colonne" class="md:w-1/4">
+                <img src="images/ulysse-brice-mbami.jpg" alt="Portrait de Ulysse Brice Mbami en costume" class="w-full rounded-lg mb-4">
+                <nav>
+                    <ul>
+                        <li><a href="#profil" class="block px-2 py-1 rounded hover:bg-blue-900 hover:text-white">Profil</a></li>
+                        <li><a href="#produit-et-processus" class="block px-2 py-1 rounded hover:bg-blue-900 hover:text-white">La Qualité: c'est le produit mais aussi le processus</a></li>
+                        <li><a href="#experience" class="block px-2 py-1 rounded hover:bg-blue-900 hover:text-white">Expérience Professionnelle</a></li>
+                        <li><a href="#competences" class="block px-2 py-1 rounded hover:bg-blue-900 hover:text-white">Compétences et Softskills</a></li>
+                        <li><a href="#certifications" class="block px-2 py-1 rounded hover:bg-blue-900 hover:text-white">Certifications</a></li>
+                        <li><a href="#formation" class="block px-2 py-1 rounded hover:bg-blue-900 hover:text-white">Formation</a></li>
+                        <li><a href="#langues" class="block px-2 py-1 rounded hover:bg-blue-900 hover:text-white">Langues</a></li>
+                        <li><a href="#contact" class="block px-2 py-1 rounded hover:bg-blue-900 hover:text-white">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <main class="md:w-3/4">
+                <section id="profil">
+                    <h2>Qui suis-je</h2>
+                    <p>Fort d'une expérience de plus de 15 ans dans le domaine de l'assurance qualité, je me suis établi en tant que spécialiste en gestion de tests. En tant que freelance, je dirige des projets de gestion de qualité qui allient méthodologies agiles et traditionnelles, garantissant ainsi la plus haute qualité logicielle. Mes certifications en tant que Professional Scrum Master et Product Owner me permettent de guider les équipes de manière efficace et d'optimiser les cycles de développement de produits.</p>
+                    <p>Mon expertise réside dans l'assurance qualité logicielle et la gestion de tests. En alliant expérience pratique et connaissance théorique approfondie, je développe des stratégies d'assurance qualité sur mesure, avec l'objectif constant d'améliorer les processus et de célébrer ensemble les succès.</p>
+                </section>
+                <section id="produit-et-processus">
+                    <h2>La Qualité: c'est le produit mais aussi le processus</h2>
+                    <video src="video/presentation-ulysse.mp4" controls poster="video/presentation-ulysse-apercu.jpg" class="w-full md:w-2/3 rounded-lg">Votre navigateur ne peut lire cette vidéo, malheureusement.</video>
+                </section>
+                <section id="experience">
+                    <h2>Expérience professionnelle</h2>
+                    <h3><span class="inline-block bg-white text-blue-900 font-bold px-2 rounded mr-1">09.2026 - aujourd'hui</span> : Itech Consult AG (La Mobilière) - Berne, Suisse</h3>
+                    <p>Dans le cadre de la protection des données utilisateurs, en équipe Scrum, nous nous assurons du respect de la réglementation en vigueur concernant la suppression efficace et totale des données utilisateurs après le délai légal de rétention et d'archivage. Toute manipulation ou sauvegarde illégale entrainerait des sanctions et pénalités juridiques et des dommages de réputation pour l'entreprise. Mon rôle en tant qu'ingénieur de qualité est de m'assurer de la bonne implémentation des mécanismes de rétention et de suppression des données.</p>
+                    <h3><span class="inline-block bg-white text-blue-900 font-bold px-2 rounded mr-1">01.2026 - 08.2026</span>: Adnovum AG (Secteur Public) - Berne, Suisse</h3>
+                    <p>En tant que Manager de tests et des livrables, mon rôle était d'assurer le développement continu et coordonné des mini-projets de sécurité et de mises à jour au sein du département du Secteur Public, en collaboration avec les équipes des couches métiers et des managers techniques. La sensibilité et la confidentialité des projets exigent un professionnalisme aguerri et une expertise établie dans la communication interdisciplinaire et interdépartementale.</p>
+                    <h3><span class="inline-block bg-white text-blue-900 font-bold px-2 rounded mr-1">11.2024 - 12.2025</span>: Année sabbatique et d'exploration d'horizons en Afrique - Douala, Cameroun</h3>
+                    <p>Au fil de ma carrière, il était opportun de faire un recentrage pour une redynamisation professionnelle, en vue d'asseoir mon expertise de gestion d'équipes, en m'essayant à de nouvelles disciplines. C'est dans ce cadre que j'ai participé à la gestion de micro-entreprises agroalimentaires (création et pilotage de petites structures dans l'aviculture, la pisciculture et la restauration rapide, mise en place de processus de gestion opérationnelle, ainsi que le développement de mes compétences entrepreneuriales). Je suis néanmoins resté appliqué au renforcement de mes compétences techniques en qualité logicielle, au moyen de certifications et recherches sur les frameworks et bonnes pratiques actuelles.</p>
+                    <h3><span class="inline-block bg-white text-blue-900 font-bold px-2 rounded mr-1">05.2020 - 10.2024</span>: ADESSO Schweiz AG (La Mobilière) - Berne, Suisse</h3>
+                    <p>Mon rôle d'ingénieur de qualité et ensuite de Maître de qualité était de valider les systèmes de tarification et de calcul, garantissant le calcul précis et exact des primes d'assurance. Par la suite, j'avais la responsabilité d'analyser et tester la présentation directe de nos produits aux clients, avec une attention particulière à la création de conceptions frontend attrayantes et efficaces, intégrées de manière transparente à des solutions backend. J'ai enfin contribué à l'amélioration de l'assurance qualité au niveau ART, avec pour objectif l'amélioration continue de nos processus.</p>
+                    <h3><span class="inline-block bg-white text-blue-900 font-bold px-2 rounded mr-1">11.2019 - 04.2020</span>: M-net Telekommunikations GmbH - Munich, Allemagne</h3>
+                    <p>Le projet agile BSI Ocean dont j'étais le responsable de la gestion qualité, a assuré une mise à jour fluide de l'ensemble de l'interface CRM, qui n'avait pas été actualisée depuis 11 ans. Les tests de régression, d'intégration, de bout en bout, d'acceptation ont été mis en place dans le cadre des cérémonies Scrum habituelles.</p>
+                    <h3><span class="inline-block bg-white text-blue-900 font-bold px-2 rounded mr-1">02.2019 - 02.2020</span>: PHOENIX Pharmahandel GmbH & Co KG - Fürth, Allemagne</h3>
+                    <p>Le transfert ETL entre les interfaces de la multinationale a été testé et coordonné de bout en bout par le responsable de tests que je suis. La coordination multinationale et le professionnalisme multiculturel étaient la quintessence de mes fonctions.</p>
+                    <h3><span class="inline-block bg-white text-blue-900 font-bold px-2 rounded mr-1">10.2018 - 11.2019</span>: Santander Consumer Bank AG - Mönchengladbach, Allemagne</h3>
+                    <p>Les équipes de responsables qualité dont je faisais partie, se devaient de garantir la fluidité et l'efficacité tout au long du cycle de vie du projet, de la communication entre tous les systèmes, tant en interne qu'avec les différentes parties prenantes. La coordination et la planification des différents types de tests, ainsi que les rapports détaillés à tous les responsables commerciaux étaient de notre responsabilité.</p>
+                    <h3><span class="inline-block bg-white text-blue-900 font-bold px-2 rounded mr-1">06.2018 - 09.2018</span>: AVL DITEST GmbH - Nuremberg, Allemagne</h3>
+                    <p>Dans mon rôle de responsable de tests, je devais garantir un niveau de qualité haut pour la toute nouvelle application web. Cela exigeait une excellente communication avec toutes les couches métiers, ainsi qu'une très bonne compréhension des dépendances et configurations techniques.</p>
+                    <h3><span class="inline-block bg-white text-blue-900 font-bold px-2 rounded mr-1">01.2018 - 05.2018</span>: Gebrüder Weiss GmbH - Bregenz, Autriche</h3>
+                    <p>Les artéfacts produits par chaque équipe Scrum devaient être testés et validés afin de garantir la stabilité, la convivialité et la performance de l'ensemble de l'interface du portail. La mise en oeuvre d'un concept de test, la description des cas de test ainsi qu'un service de conseil concernant les meilleurs outils pour la gestion des tests et l'automatisation de ces tests faisaient partie de mes responsabilités.</p>
+                    <h3><span class="inline-block bg-white text-blue-900 font-bold px-2 rounded mr-1">04.2011 - 11.2017</span>: Telefónica Germany GmbH & Co. OHG - Munich, Allemagne</h3>
+                    <p>En tant que gestionnaire des services, une présentation assurée et une communication claire étaient essentielles. De la communication au niveau C jusqu'à la transparence envers le comité de pilotage (composé de PRODYNA SE, QNIT AG) et divers partenaires commerciaux, une communication efficace était indispensable pour garantir le bon déroulement du projet.</p>
+                </section>
+                <section id="competences">
+                    <h2>Compétences et Softskills</h2>
+                    <ul>
+                        <li>Assurance qualité logicielle</li>
+                        <li>Gestion de la qualité</li>
+                        <li>Gestion des tests</li>
+                        <li>Optimisation des processus de test</li>
+                        <li>Analyse, définition et exécution des tests</li>
+                    </ul>
+                </section>
+                <section id="certifications">
+                    <h2>Certifications</h2>
+                    <ul>
+                        <li>ISTQB Certified Tester Advanced Level - Test Manager</li>
+                        <li>ISTQB Certified Tester - Agile Tester</li>
+                        <li>ISTQB Certified Tester - Foundation Level</li>
+                        <li>Tricentis Tosca Fundamentals - Automating web application testing (AS1)</li>
+                        <li>PSM I - Professional SCRUM Master I</li>
+                        <li>PSPO I - Professional SCRUM Product Owner I</li>
+                        <li>PMF - Project Management Fundamentals</li>
+                        <li>IREB CPRE - Certified Professional for Requirements Engineering - Foundation Level</li>
+                    </ul>
+                </section>
+                <section id="formation">
+                    <h2>Formation</h2>
+                    <ul>
+                        <li>Licence Informatique - IED Paris 8 - Paris, France - <time>2026</time> - En cours</li>
+                        <li>Angewandte Informatik - Technische Hochschule Mittelhessen - Giessen, Allemagne - <time>2008</time> - <time>2011</time></li>
+                        <li>Licence en Philosophie et Psychologie - Université de Douala - Douala, Cameroun - <time>2000</time> - <time>2003</time></li>
+                    </ul>
+                </section>
+                <section id="langues">
+                    <h2>Langues</h2>
+                    <img src="images/ulysse-brice-mbami2.jpg" alt="Ulysse en mode décontracté" class="w-1/2 md:w-1/3 float-right ml-4 rounded-lg">
+                    <ul>
+                        <li>Français - langue maternelle</li>
+                        <li>Anglais - langue maternelle</li>
+                        <li>Allemand - excellent</li>
+                        <li>Espagnol - bon niveau</li>
+                    </ul>
+                </section>
+                <section id="contact" class="clear-both">
+                    <h2>Contact</h2>
+                    <ul>
+                        <li><a href="https://www.linkedin.com/in/ulysse-brice-mbami-8ba91917a/">Linkedin</a></li>
+                        <li><a href="#profil">Mon profil</a></li>
+                        <li><a href="mailto:professionals@mbami.ch">Professionals@mbami.ch</a></li>
+                        <li>Berne, Suisse</li>
+                    </ul>
+                </section>
+                <section id="liens">
+                    <h2>Liens</h2>
+                    <ul>
+                        <li><a href="https://www.scrum.org/">Scrum.org</a></li>
+                        <li><a href="https://istqb.org/">istqb.org</a></li>
+                        <li><a href="https://www.tricentis.com/fr/products/automate-continuous-testing-tosca">All about TOSCA</a></li>
+                    </ul>
+                </section>
+            </main>
+        </div>
+        <footer class="bg-blue-900 text-white text-center p-4 mt-8">N'hésitez plus: contactez-nous pour tous vos besoins et toutes vos inquiétudes en qualité logicielle</footer>
+        
+    </body>
+</html>
